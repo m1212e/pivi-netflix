@@ -1,0 +1,15 @@
+{
+	"id": "netflix",
+	"name": "Netflix",
+	"version": "0.1.0",
+	"description": "Netflix on the TV: catalog status and what is missing",
+	"protocol": 2,
+	"features": [
+		"screen"
+	],
+	"permissions": [],
+	"entryScreenId": "browse",
+	"icon": "<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"0 0 48 48\\\"><rect width=\\\"48\\\" height=\\\"48\\\" rx=\\\"10\\\" fill=\\\"#E50914\\\"/><path d=\\\"M16 8h6l6 20V8h6v32h-6l-6-20v20h-6z\\\" fill=\\\"#FFFFFF\\\"/></svg>",
+	"primaryColor": "#e50914",
+	"secondaryColor": "#141414"
+}
