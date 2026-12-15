@@ -1,10 +1,12 @@
 # Netflix
 
-Catalog status screen for the TV. An app for [pivi](https://github.com/m1212e/pivi).
+Netflix on the TV, as far as it can go: a shortcut from the TV to Netflix on your phone. An app for
+[pivi](https://github.com/m1212e/pivi).
 
-This app is a status screen, not a catalog: Netflix has no public API and every stream it serves
-is Widevine-DRM protected, which pivi's player cannot decrypt. See `AGENTS.md` for what a real
-version would need.
+Netflix has no public API and every stream it serves is Widevine-DRM protected, which pivi's
+player cannot decrypt. So the app doesn't pretend to be a catalog. It opens Netflix on the
+paired phone instead (the start page, My List, New & Popular, and a search typed on the TV), in Netflix's own
+app when it is installed, and explains why it can't play on the TV. See `AGENTS.md`.
 
 ```sh
 bun install
